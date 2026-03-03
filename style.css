@@ -1,0 +1,162 @@
+/* ====== BASE ====== */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a; /* azul oscuro limpio */
+  color: #e2e8f0;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  padding: 25px 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* ====== LAYOUT ====== */
+
+.layout {
+  display: flex;
+  gap: 25px;
+  padding: 20px 40px;
+}
+
+.panel-jugadores {
+  width: 30%;
+}
+
+.panel-juego {
+  width: 70%;
+}
+
+/* ====== TARJETAS ====== */
+
+.card {
+  background: #1e293b;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ====== BOTONES ====== */
+
+button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+button:disabled {
+  background: #64748b;
+  cursor: not-allowed;
+}
+
+/* ====== CARTA ====== */
+
+.carta {
+  font-size: 55px;
+  background: white;
+  color: black;
+  border-radius: 12px;
+  padding: 25px;
+  display: inline-block;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.carta.animar {
+  transform: rotateY(360deg);
+}
+
+/* ====== PISTA ====== */
+
+.pista-linea {
+  position: relative;
+  height: 60px;
+  margin: 20px 0;
+  background: #334155;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.meta-bandera {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 8px;
+  background: repeating-linear-gradient(
+    45deg,
+    white,
+    white 8px,
+    black 8px,
+    black 16px
+  );
+}
+
+.caballo {
+  position: absolute;
+  top: 12px;
+  font-size: 40px;
+  transition: left 0.4s ease;
+}
+
+/* ====== MARCADOR ====== */
+
+.jugador-card {
+  background: #0f172a;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #334155;
+}
+
+.jugador-card strong {
+  font-size: 15px;
+}
+
+.jugador-lider {
+  border: 2px solid #facc15;
+  background: #1e293b;
+}
+
+/* ====== CONTROLES ====== */
+
+.controles {
+  text-align: center;
+  margin: 25px 0;
+}
+
+/* ====== POPUP GANADOR ====== */
+
+.popup-ganador {
+  position: fixed;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #facc15;
+  color: #111;
+  padding: 20px 40px;
+  border-radius: 14px;
+  font-size: 22px;
+  font-weight: 600;
+  transition: top 0.5s ease;
+  z-index: 1000;
+}
+
+.popup-ganador.mostrar {
+  top: 40px;
+}

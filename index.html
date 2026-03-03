@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrera de Caballos PRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🐎 Carrera de Caballos PRO</h1>
+
+<div class="layout">
+
+  <!-- PANEL IZQUIERDO -->
+  <div class="panel-jugadores card">
+    <h2>🎮 Jugadores</h2>
+
+    <div>
+      <label>Cantidad:</label>
+      <select id="numJugadores">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+      </select>
+      <button id="btnConfigurar">Configurar</button>
+    </div>
+
+    <div id="configJugadores"></div>
+    <button id="btnIniciar" style="display:none;">Iniciar Carrera</button>
+
+    <hr>
+
+    <div id="marcador"></div>
+  </div>
+
+  <!-- PANEL DERECHO -->
+  <div class="panel-juego">
+
+    <div class="card carta-panel">
+      <h2>🎴 Carta</h2>
+      <div id="cartaActual" class="carta">-</div>
+    </div>
+
+    <div class="card pista-panel">
+      <h2>🏁 Carrera</h2>
+      <div id="pista"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="controles">
+  <button id="btnCarta" disabled>Sacar Carta</button>
+  <button id="btnNuevaRonda" disabled>Nueva Ronda</button>
+</div>
+
+<h2 id="mensajeGanador"></h2>
+
+<div id="popupGanador" class="popup-ganador">
+  <div id="popupContenido"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
